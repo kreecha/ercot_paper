@@ -102,4 +102,4 @@ If you use these data, please cite the paper above.
 
 Kreecha Puphaiboon, Banpu Public Company Limited.
 
-kreecha.p@banpu.co.th
+kreecha_p@banpu.co.th
